@@ -1,0 +1,1 @@
+const heloB = "HELLO2";
