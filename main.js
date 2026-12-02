@@ -18,6 +18,6 @@ echo "# purwadhika-git-jcwdbsd41" >> README.md
 git add README.md
 git commit -m "first commit" / m = messages
 git branch -M main // M = modif --> untuk ubah ubah branch
-
+git checkout -b new-branch
  * 
  */
